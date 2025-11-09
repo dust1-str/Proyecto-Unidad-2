@@ -1,0 +1,40 @@
+# Archivos y carpetas que Unity genera automáticamente
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+sysinfo.txt
+*.booproj
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.tmp
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+
+# Cache de paquetes
+.gradle/
+.idea/
+.vscode/
+
+# Builds móviles
+*.apk
+*.aab
+*.ipa
+*.xcodeproj
+*.xcworkspace
+
+# Configuración de Plastic (por si la llegas a activar)
+.plastic/
